@@ -1,2 +1,2 @@
 # SafeLink-AI
-Cybersecurity App
+Emmanuel W. Wehyee Cybersecurity webApp
